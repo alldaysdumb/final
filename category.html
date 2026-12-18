@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AETHER — Departments</title>
+<meta name="description" content="AETHER departments — precision audio, computing and desk objects, tested in our Copenhagen studio.">
+<meta name="theme-color" content="#0a0a0c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="preload" href="assets/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.replace('no-js','js');try{var t=localStorage.getItem('aether-theme');if(t==='light')document.documentElement.setAttribute('data-theme','light');var l=localStorage.getItem('aether-lang');if(l==='ru')document.documentElement.setAttribute('lang','ru');}catch(e){}</script>
+</head>
+<body class="is-loading cat-page">
+
+<a class="skip" href="#catGridSection" data-i18n="skip">Skip to content</a>
+
+<!-- ============ SVG ICON SPRITE ============ -->
+<svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0" style="position:absolute;overflow:hidden">
+  <defs>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 14.3A8.7 8.7 0 0 1 9.7 3.6a8.7 8.7 0 1 0 10.7 10.7Z"/><path d="M17.2 3.6v3.2M15.6 5.2h3.2"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.9v2.3M12 18.8v2.3M2.9 12h2.3M18.8 12h2.3M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M18.5 5.5l-1.7 1.7M7.2 16.8l-1.7 1.7"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.6 15.6 4.6 4.6"/><path d="M8.2 11.4a2.7 2.7 0 0 1 2.4-3"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8.2h13l-.8 11.5a1.5 1.5 0 0 1-1.5 1.4H7.8a1.5 1.5 0 0 1-1.5-1.4L5.5 8.2Z"/><path d="M9 8.2V6.6a3 3 0 0 1 6 0v1.6"/><path d="M9.4 12.5c.9.9 4.3.9 5.2 0"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.2 6.2l11.6 11.6M17.8 6.2 6.2 17.8"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 12h-15M10.5 6l-6 6 6 6"/></symbol>
+    <symbol id="i-arrow-ur" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 16.5l9-9M8.8 7.5h7.7v7.7"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.2v13.6M5.2 12h13.6"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 12h13.6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="m4.8 12.7 4.5 4.5L19.2 6.8"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.8l2.75 5.7 6.25.86-4.55 4.37 1.12 6.22L12 17.02l-5.57 2.93 1.12-6.22L3 9.36l6.25-.86L12 2.8Z" fill="currentColor"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M12 2.6c.7 5.2 3.6 8.1 8.8 8.8-5.2.7-8.1 3.6-8.8 8.8-.7-5.2-3.6-8.1-8.8-8.8 5.2-.7 8.1-3.6 8.8-8.8Z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8 19.4 5.6v5.6c0 4.6-3 8.2-7.4 9.9-4.4-1.7-7.4-5.3-7.4-9.9V5.6L12 2.8Z"/><path d="m8.7 11.9 2.3 2.3 4.3-4.5"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.8 6.6h10.9v9.4H2.8z"/><path d="M13.7 9.8h3.9l3 3.1v3.1h-6.9z"/><circle cx="7" cy="17.6" r="1.9"/><circle cx="17" cy="17.6" r="1.9"/></symbol>
+    <symbol id="i-return" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.2 9.4h10.2a5 5 0 0 1 0 10H8.2"/><path d="M7.8 5.4 4 9.4l3.8 4"/></symbol>
+    <symbol id="i-headphones" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.2 14.4v-2.2a7.8 7.8 0 0 1 15.6 0v2.2"/><rect x="3" y="13.4" width="4.2" height="6.8" rx="2"/><rect x="16.8" y="13.4" width="4.2" height="6.8" rx="2"/></symbol>
+    <symbol id="i-laptop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4.2" y="5" width="15.6" height="10.4" rx="1.8"/><path d="M2.4 18.6h19.2"/></symbol>
+    <symbol id="i-keyboard" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.6" y="6.4" width="18.8" height="11.2" rx="2.2"/><path d="M6.4 10h.4M9.4 10h.4M12.4 10h.4M15.4 10h.4M8 13.9h8"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 7h15M9.5 7V4.8h5V7M6.6 7l.8 12.2a1.5 1.5 0 0 0 1.5 1.4h6.2a1.5 1.5 0 0 0 1.5-1.4L17.4 7"/><path d="M10.2 11v5.6M13.8 11v5.6"/></symbol>
+    <symbol id="i-sort" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4.6v14.8M3.8 8 7 4.6 10.2 8M17 19.4V4.6M13.8 16l3.2 3.4 3.2-3.4"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.4" width="18" height="13.2" rx="2.2"/><path d="m3.8 7.2 8.2 6 8.2-6"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M9.6 5.4c-3 1.6-4.8 4.2-4.8 7.7 0 3.2 1.9 5.5 4.6 5.5 2.3 0 3.9-1.6 3.9-3.8 0-2.1-1.4-3.6-3.4-3.6-.4 0-.8.1-1.1.2.4-1.4 1.5-2.6 3.1-3.5l-2.3-2.5Zm9 0c-3 1.6-4.8 4.2-4.8 7.7 0 3.2 1.9 5.5 4.6 5.5 2.3 0 3.9-1.6 3.9-3.8 0-2.1-1.4-3.6-3.4-3.6-.4 0-.8.1-1.1.2.4-1.4 1.5-2.6 3.1-3.5l-2.3-2.5Z" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ PRELOADER ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__brand" aria-hidden="true">
+    <span>A</span><span>E</span><span>T</span><span>H</span><span>E</span><span>R</span>
+  </div>
+  <div class="loader__bottom">
+    <p class="mono" data-i18n="tagline">Sound · Vision · Beyond</p>
+    <div class="loader__count"><span id="loadNum">0</span><sup>%</sup></div>
+  </div>
+  <div class="loader__bar"><i id="loadBar"></i></div>
+</div>
+
+<!-- ============ TRANSITION CURTAIN (theme / language) ============ -->
+<div class="curtain" id="curtain" aria-hidden="true">
+  <div class="curtain__veil">
+    <i class="curtain__blob curtain__blob--a"></i>
+    <i class="curtain__blob curtain__blob--b"></i>
+    <i class="curtain__blob curtain__blob--c"></i>
+    <i class="curtain__blob curtain__blob--d"></i>
+    <i class="curtain__ring"></i>
+  </div>
+  <div class="curtain__stage">
+    <div class="curtain__word">
+      <span class="curtain__letter" data-letter="A"><span class="curtain__glyph">A</span><span class="curtain__shard">A</span><span class="curtain__shard">A</span><span class="curtain__shard">A</span><span class="curtain__shard">A</span></span>
+      <span class="curtain__letter" data-letter="E"><span class="curtain__glyph">E</span><span class="curtain__shard">E</span><span class="curtain__shard">E</span><span class="curtain__shard">E</span><span class="curtain__shard">E</span></span>
+      <span class="curtain__letter" data-letter="T"><span class="curtain__glyph">T</span><span class="curtain__shard">T</span><span class="curtain__shard">T</span><span class="curtain__shard">T</span><span class="curtain__shard">T</span></span>
+      <span class="curtain__letter" data-letter="H"><span class="curtain__glyph">H</span><span class="curtain__shard">H</span><span class="curtain__shard">H</span><span class="curtain__shard">H</span><span class="curtain__shard">H</span></span>
+      <span class="curtain__letter" data-letter="E"><span class="curtain__glyph">E</span><span class="curtain__shard">E</span><span class="curtain__shard">E</span><span class="curtain__shard">E</span><span class="curtain__shard">E</span></span>
+      <span class="curtain__letter" data-letter="R"><span class="curtain__glyph">R</span><span class="curtain__shard">R</span><span class="curtain__shard">R</span><span class="curtain__shard">R</span><span class="curtain__shard">R</span></span>
+    </div>
+  </div>
+  <p class="curtain__label mono" id="curtainLabel"></p>
+  <div class="curtain__bar"><i></i></div>
+</div>
+
+<!-- ============ CURSOR / GRAIN / RULES ============ -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"><span id="cursorLabel">VIEW</span></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="rules" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="scrollbar-progress" aria-hidden="true"><i id="pageProgress"></i></div>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="header__inner wrap">
+    <a class="brand" href="index.html" aria-label="AETHER home">
+      <span class="brand__word">AETHER</span><sup>®</sup>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html"><span data-i18n="navHome">Home</span><em>01</em></a>
+      <a href="index.html#shop"><span data-i18n="navShop">Shop</span><em>02</em></a>
+      <a href="index.html#departments" class="is-current" aria-current="true"><span data-i18n="bentoEyebrow">Departments</span><em>03</em></a>
+      <a href="index.html#ethos"><span data-i18n="navEthos">Ethos</span><em>04</em></a>
+      <a href="index.html#reviews"><span data-i18n="navReviews">Reviews</span><em>05</em></a>
+    </nav>
+
+    <div class="header__actions">
+      <button class="icon-btn lang-btn" id="langBtn" aria-label="Switch language" data-i18n-aria="ariaLang" data-cursor>
+        <span id="langLabel">EN</span>
+      </button>
+      <button class="icon-btn theme-btn" id="themeBtn" aria-label="Switch theme" data-i18n-aria="ariaTheme" data-cursor>
+        <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-moon"/></svg>
+        <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sun"/></svg>
+      </button>
+      <button class="icon-btn" id="searchBtn" aria-label="Search products" data-i18n-aria="ariaSearch" data-cursor>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg>
+      </button>
+      <button class="icon-btn bag-btn" id="bagBtn" aria-label="Open shopping bag" data-i18n-aria="ariaBag" data-cursor>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bag"/></svg>
+        <span class="bag-count" id="bagCount">0</span>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" data-i18n-aria="ariaMenu" aria-expanded="false" data-cursor>
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ OVERLAY MENU ============ -->
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__bg"><img src="assets/airpods-max.webp" alt="" aria-hidden="true"></div>
+  <div class="menu__inner wrap">
+    <nav class="menu__nav" aria-label="Overlay">
+      <a href="index.html" class="menu__link"><span class="mono">01</span><span data-i18n="navHome">Home</span></a>
+      <a href="index.html#collection" class="menu__link"><span class="mono">02</span><span data-i18n="navCollection">Collection</span></a>
+      <a href="index.html#departments" class="menu__link"><span class="mono">03</span><span data-i18n="bentoEyebrow">Departments</span></a>
+      <a href="index.html#ethos" class="menu__link"><span class="mono">04</span><span data-i18n="navEthos">Ethos</span></a>
+      <a href="index.html#reviews" class="menu__link"><span class="mono">05</span><span data-i18n="navReviews">Reviews</span></a>
+      <a href="index.html#newsletter" class="menu__link"><span class="mono">06</span><span data-i18n="navNewsletter">Newsletter</span></a>
+    </nav>
+    <div class="menu__aside">
+      <p class="mono" data-i18n="cph">Copenhagen — 55.6761° N</p>
+      <div class="menu__cats">
+        <a href="category.html?cat=audio" data-cursor><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-headphones"/></svg><span data-i18n="catAudio">Audio</span><em>05</em></a>
+        <a href="category.html?cat=computing" data-cursor><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-laptop"/></svg><span data-i18n="catComputing">Computing</span><em>05</em></a>
+        <a href="category.html?cat=desk" data-cursor><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-keyboard"/></svg><span data-i18n="catDesk">Desk</span><em>04</em></a>
+      </div>
+      <a class="menu__mail" href="mailto:studio@aether.audio">studio@aether.audio</a>
+      <div class="menu__socials">
+        <a href="#" data-cursor>Instagram</a><a href="#" data-cursor>YouTube</a><a href="#" data-cursor>X</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ SEARCH ============ -->
+<div class="search" id="search" aria-hidden="true">
+  <div class="search__top wrap">
+    <span class="mono" data-i18n="searchTop">Search the atelier</span>
+    <button class="icon-btn" id="searchClose" aria-label="Close search" data-i18n-aria="ariaClose" data-cursor>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-close"/></svg>
+    </button>
+  </div>
+  <div class="search__body wrap">
+    <label class="visually-hidden" for="searchInput" data-i18n="ariaSearch">Search products</label>
+    <input id="searchInput" type="search" placeholder="Try “keyboard” or “audio”" data-i18n-ph="searchPh" autocomplete="off">
+    <div class="search__results" id="searchResults"></div>
+    <p class="search__hint mono" data-i18n="searchHint">Press ESC to close</p>
+  </div>
+</div>
+<main id="top" class="cat-main">
+
+  <!-- ============ BREADCRUMBS ============ -->
+  <nav class="crumbs wrap" aria-label="Breadcrumb">
+    <a href="index.html" data-cursor data-i18n="navHome">Home</a>
+    <span class="crumbs__sep" aria-hidden="true">/</span>
+    <a href="index.html#departments" data-cursor data-i18n="bentoEyebrow">Departments</a>
+    <span class="crumbs__sep" aria-hidden="true">/</span>
+    <span class="crumbs__now" id="crumbCat" aria-current="page">Audio</span>
+  </nav>
+
+  <!-- ============ CATEGORY HERO ============ -->
+  <section class="cat-hero" id="catHero" aria-labelledby="catPageTitle">
+    <div class="cat-hero__glow" aria-hidden="true"></div>
+    <div class="cat-hero__inner wrap">
+      <div class="cat-hero__copy">
+        <p class="eyebrow" data-hero="1"><span class="eyebrow__bar"></span><span id="catNum">01</span> — <span data-i18n="deptLabel">Department</span></p>
+        <h1 class="h-display cat-hero__title" id="catPageTitle" data-split>Listen <em>closer.</em></h1>
+        <p class="cat-hero__lede" id="catLede" data-hero="4"></p>
+
+        <div class="cat-hero__actions" data-hero="5">
+          <a class="btn btn--solid magnetic" href="#catGridSection" data-cursor>
+            <span data-i18n="catHeroCta">Shop the department</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="index.html#departments" data-cursor>
+            <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-left"/></svg></span>
+            <span data-i18n="catHeroGhost">All departments</span>
+          </a>
+        </div>
+
+        <ul class="cat-hero__meta" data-hero="6">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spark"/></svg><span data-i18n="catHeroMeta1">Tested in Copenhagen</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-truck"/></svg><span data-i18n="catHeroMeta2">Ships within 24 hours</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shield"/></svg><span data-i18n="catHeroMeta3">2-year warranty</span></li>
+        </ul>
+      </div>
+
+      <div class="cat-hero__stage" id="catStage" aria-hidden="true">
+        <div class="cat-stage__orb cat-stage__orb--a"></div>
+        <div class="cat-stage__orb cat-stage__orb--b"></div>
+        <div class="cat-stage__ring"></div>
+        <div class="cat-stage__item cat-stage__item--1" data-stage="0"><img src="assets/airpods-max.webp" alt="" draggable="false"></div>
+        <div class="cat-stage__item cat-stage__item--2" data-stage="1"><img src="assets/sony-wh1000xm5.webp" alt="" draggable="false"></div>
+        <div class="cat-stage__item cat-stage__item--3" data-stage="2"><img src="assets/marshall-emberton.webp" alt="" draggable="false"></div>
+        <div class="cat-stage__count"><strong id="catStageCount">05</strong><span class="mono" data-i18n="catInStock">in stock</span></div>
+        <div class="cat-stage__tag mono"><span data-i18n="catStageLabel">Featured in this department</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DEPARTMENT SWITCHER ============ -->
+  <div class="cat-switch-wrap wrap">
+    <nav class="cat-switch" id="catSwitch" aria-label="Departments">
+      <a class="cat-pill" href="category.html?cat=audio" data-cat="audio" data-cursor>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-headphones"/></svg>
+        <span class="cat-pill__name" data-i18n="catAudio">Audio</span>
+        <em class="cat-pill__n">05</em>
+      </a>
+      <a class="cat-pill" href="category.html?cat=computing" data-cat="computing" data-cursor>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-laptop"/></svg>
+        <span class="cat-pill__name" data-i18n="catComputing">Computing</span>
+        <em class="cat-pill__n">05</em>
+      </a>
+      <a class="cat-pill" href="category.html?cat=desk" data-cat="desk" data-cursor>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-keyboard"/></svg>
+        <span class="cat-pill__name" data-i18n="catDesk">Desk</span>
+        <em class="cat-pill__n">04</em>
+      </a>
+    </nav>
+  </div>
+
+  <!-- ============ CATALOG ============ -->
+  <section class="cat-catalog wrap" id="catGridSection" aria-labelledby="catListTitle">
+    <div class="section-head section-head--shop">
+      <div>
+        <p class="eyebrow" data-reveal><span class="eyebrow__bar"></span><span id="catStockNum">05</span> — <span data-i18n="catListEyebrow">In stock now</span></p>
+        <h2 class="h-display" id="catListTitle" data-split data-reveal data-i18n-html="catListTitle">The full <em>line-up.</em></h2>
+      </div>
+      <div class="cat-sorts" role="tablist" aria-label="Sort products" data-reveal>
+        <span class="cat-sorts__label mono"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sort"/></svg><span data-i18n="catSortLabel">Sort</span></span>
+        <button class="filter is-active" type="button" role="tab" aria-selected="true" data-sort="featured" data-i18n="sortFeatured">Featured</button>
+        <button class="filter" type="button" role="tab" aria-selected="false" data-sort="priceAsc" data-i18n="sortPriceAsc">Price: low to high</button>
+        <button class="filter" type="button" role="tab" aria-selected="false" data-sort="priceDesc" data-i18n="sortPriceDesc">Price: high to low</button>
+        <button class="filter" type="button" role="tab" aria-selected="false" data-sort="name" data-i18n="sortName">A–Z</button>
+      </div>
+    </div>
+
+    <div class="grid" id="catGrid"></div>
+
+    <div class="cat-catalog__foot" data-reveal>
+      <p class="mono" id="catFootnote"></p>
+      <a class="link-arrow" href="index.html#shop" data-cursor><span data-i18n="catAllLink">All products</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ WHY AETHER ============ -->
+  <section class="cat-why wrap" aria-label="Why AETHER">
+    <div class="cat-why__grid">
+      <article class="why-card" data-reveal>
+        <span class="why-card__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-truck"/></svg></span>
+        <h3 data-i18n="why1Title">Free worldwide shipping</h3>
+        <p data-i18n="why1Text">Carbon-neutral, tracked and dispatched within 24 hours from Copenhagen.</p>
+      </article>
+      <article class="why-card" data-reveal style="--d:.08s">
+        <span class="why-card__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shield"/></svg></span>
+        <h3 data-i18n="why2Title">2-year warranty</h3>
+        <p data-i18n="why2Text">Covered by the maker and by us — repairs handled in-house, not outsourced.</p>
+      </article>
+      <article class="why-card" data-reveal style="--d:.16s">
+        <span class="why-card__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-return"/></svg></span>
+        <h3 data-i18n="why3Title">30-day returns</h3>
+        <p data-i18n="why3Text">Live with it for a month. If it isn’t you, send it back — we cover the label.</p>
+      </article>
+      <article class="why-card" data-reveal style="--d:.24s">
+        <span class="why-card__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spark"/></svg></span>
+        <h3 data-i18n="why4Title">Tested in our studio</h3>
+        <p data-i18n="why4Text">Every unit is unboxed, calibrated and lived with before it earns a shelf.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ OTHER DEPARTMENTS ============ -->
+  <section class="cat-other wrap" id="catOther" aria-labelledby="catOtherTitle">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow" data-reveal><span class="eyebrow__bar"></span><span data-i18n="bentoEyebrow">Departments</span></p>
+        <h2 class="h-display" id="catOtherTitle" data-split data-reveal data-i18n-html="catOtherTitle">Keep <em>exploring.</em></h2>
+      </div>
+      <p class="section-head__note" data-reveal data-i18n="catOtherNote">Two more departments, same obsession with detail.</p>
+    </div>
+    <div class="cat-other__grid" id="catOtherGrid"></div>
+  </section>
+
+  <!-- ============ STUDIO CTA ============ -->
+  <section class="cta cat-cta" id="newsletter" aria-labelledby="catCtaTitle">
+    <div class="cta__asterisk" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-spark"/></svg></div>
+    <div class="cta__inner wrap">
+      <p class="eyebrow" data-reveal><span class="eyebrow__bar"></span><span data-i18n="footerStudio">Studio</span></p>
+      <h2 class="h-display" id="catCtaTitle" data-split data-reveal style="--d:.08s" data-i18n-html="catCtaTitle">Can’t decide? <em>Ask the studio.</em></h2>
+      <p class="cta__lede" data-reveal style="--d:.16s" data-i18n="catCtaText">Tell us how you work and listen — we’ll reply within one working day with two or three honest picks, no upsell.</p>
+      <div class="cat-cta__actions" data-reveal style="--d:.24s">
+        <a class="btn btn--dark magnetic" href="mailto:studio@aether.audio" data-cursor>
+          <span data-i18n="catCtaBtn">Write to the studio</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="footer">
+  <div class="footer__top wrap">
+    <div class="footer__brand" data-reveal>
+      <p class="mono">AETHER Audio CPH</p>
+      <p data-i18n="footerBlurb">Precision objects for sound, work and play. Selected in Copenhagen, delivered carbon-neutral, backed by a 2-year warranty.</p>
+      <a class="link-arrow" href="mailto:studio@aether.audio" data-cursor>studio@aether.audio
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>
+      </a>
+    </div>
+
+    <nav class="footer__col" aria-label="Shop" data-reveal style="--d:.08s">
+      <h3 class="mono" data-i18n="footerShop">Shop</h3>
+      <a href="category.html?cat=audio" data-cursor><span data-i18n="catAudio">Audio</span> <em class="footer__tag">05</em></a>
+      <a href="category.html?cat=computing" data-cursor><span data-i18n="catComputing">Computing</span> <em class="footer__tag">05</em></a>
+      <a href="category.html?cat=desk" data-cursor><span data-i18n="catDesk">Desk</span> <em class="footer__tag">04</em></a>
+      <a href="index.html#shop" data-cursor data-open-product="aether-keys">Keychron Q1 Pro</a>
+      <a href="index.html#shop" data-cursor data-open-product="aether-one">AirPods Max</a>
+    </nav>
+
+    <nav class="footer__col" aria-label="Studio" data-reveal style="--d:.16s">
+      <h3 class="mono" data-i18n="footerStudio">Studio</h3>
+      <a href="index.html#ethos" data-cursor data-i18n="navEthos">Ethos</a>
+      <a href="index.html#reviews" data-cursor data-i18n="navReviews">Reviews</a>
+      <a href="index.html#newsletter" data-cursor data-i18n="navNewsletter">Newsletter</a>
+      <a href="#" data-cursor data-i18n="footerJournal">Journal</a>
+      <a href="#" data-cursor data-i18n="footerCareers">Careers</a>
+    </nav>
+
+    <nav class="footer__col" aria-label="Support" data-reveal style="--d:.24s">
+      <h3 class="mono" data-i18n="footerSupport">Support</h3>
+      <a href="#" data-cursor data-i18n="footerShipping">Shipping</a>
+      <a href="#" data-cursor data-i18n="footerReturns">Returns</a>
+      <a href="#" data-cursor data-i18n="footerWarranty">Warranty</a>
+      <a href="#" data-cursor data-i18n="footerContact">Contact</a>
+      <a href="#" data-cursor data-i18n="footerA11y">Accessibility</a>
+    </nav>
+  </div>
+
+  <div class="footer__word-mask" data-reveal-word>
+    <div class="footer__word" aria-hidden="true">AETHER</div>
+  </div>
+
+  <div class="footer__bottom wrap">
+    <p class="mono" data-i18n="footerCopy">© 2026 Aether Audio ApS — All rights reserved</p>
+    <p class="mono footer__time"><span data-i18n="footerCity">Copenhagen</span> <span id="clock">00:00</span></p>
+    <div class="footer__legal">
+      <a href="#" class="mono" data-cursor data-i18n="footerPrivacy">Privacy</a>
+      <a href="#" class="mono" data-cursor data-i18n="footerTerms">Terms</a>
+      <a href="#top" class="mono" data-cursor data-i18n="footerTop">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ BAG ============ -->
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Shopping bag">
+  <div class="drawer__head">
+    <h2><span data-i18n="bagTitle">Your bag</span> <span id="drawerCount">(0)</span></h2>
+    <button class="icon-btn" id="drawerClose" aria-label="Close bag" data-i18n-aria="ariaCloseBag">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-close"/></svg>
+    </button>
+  </div>
+
+  <div class="drawer__body" id="drawerBody">
+    <div class="drawer__empty" id="drawerEmpty">
+      <p class="mono" data-i18n="bagEmptyTitle">Your bag is empty</p>
+      <p data-i18n="bagEmptyText">Silence is golden — but the good kind comes in aluminium.</p>
+      <button class="btn btn--line" id="emptyShopBtn" data-i18n="bagEmptyBtn">Browse objects</button>
+    </div>
+    <div class="drawer__items" id="drawerItems"></div>
+  </div>
+
+  <div class="drawer__foot" id="drawerFoot">
+    <div class="drawer__row"><span class="mono" data-i18n="bagSubtotal">Subtotal</span><strong id="cartTotal">$0</strong></div>
+    <p class="drawer__ship mono" data-i18n="bagShip">Shipping &amp; taxes calculated at checkout — free over $200.</p>
+    <button class="btn btn--solid btn--full" id="checkoutBtn" data-cursor>
+      <span data-i18n="bagCheckout">Checkout</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>
+    </button>
+    <p class="drawer__secure mono" data-i18n="bagSecure">Secure payment · 30-day returns · 2-year warranty</p>
+  </div>
+</aside>
+
+<!-- ============ PRODUCT QUICK VIEW ============ -->
+<div class="modal" id="productModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalName">
+  <div class="modal__backdrop" data-modal-close></div>
+  <div class="modal__panel" role="document">
+    <button class="icon-btn modal__close" id="modalClose" data-modal-close aria-label="Close" data-i18n-aria="ariaClose" data-cursor>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-close"/></svg>
+    </button>
+    <div class="modal__media" id="modalMedia">
+      <span class="modal__tag" id="modalTag"></span>
+      <img id="modalImg" src="assets/keychron-q1-pro.webp" alt="" draggable="false">
+      <div class="modal__price" id="modalPrice">$0</div>
+    </div>
+    <div class="modal__content">
+      <p class="eyebrow"><span class="eyebrow__bar"></span><span id="modalCat"></span></p>
+      <h2 class="modal__name" id="modalName"></h2>
+      <p class="modal__meta mono" id="modalMeta"></p>
+      <p class="modal__desc" id="modalDesc"></p>
+      <div class="modal__specs-head"><span class="mono" data-i18n="specsTitle">Specifications</span><span class="modal__line"></span></div>
+      <dl class="specs" id="modalSpecs"></dl>
+      <div class="modal__actions">
+        <button class="btn btn--solid" id="modalAdd" data-cursor>
+          <span data-i18n="addToBag">Add to bag</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg>
+        </button>
+        <p class="modal__note mono" data-i18n="modalNote">Free shipping · 2-year warranty · 30-day returns</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ TOAST ============ -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <span class="toast__check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>
+  <span id="toastText">Added to bag</span>
+</div>
+
+<script src="catalog.js" defer></script>
+<script src="category.js" defer></script>
+</body>
+</html>

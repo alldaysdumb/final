@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Aether Book 14 laptop with a pale blue display">
+  <defs>
+    <linearGradient id="lapLid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#59617a"/><stop offset=".2" stop-color="#262a3a"/>
+      <stop offset=".55" stop-color="#14161f"/><stop offset=".82" stop-color="#2c3145"/><stop offset="1" stop-color="#0d0e14"/>
+    </linearGradient>
+    <linearGradient id="lapDeck" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5a637c"/><stop offset=".28" stop-color="#272b3a"/>
+      <stop offset=".62" stop-color="#3a4157"/><stop offset="1" stop-color="#14161f"/>
+    </linearGradient>
+    <linearGradient id="lapScreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaf3ff"/><stop offset=".45" stop-color="#bcd6ff"/><stop offset="1" stop-color="#86a2e6"/>
+    </linearGradient>
+    <linearGradient id="lapCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".85"/><stop offset="1" stop-color="#ffffff" stop-opacity=".45"/>
+    </linearGradient>
+    <linearGradient id="lapBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5c4fb0"/><stop offset=".5" stop-color="#b59cf2"/><stop offset="1" stop-color="#f0a9cf"/>
+    </linearGradient>
+    <radialGradient id="lapGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#a9c8ff" stop-opacity=".55"/><stop offset="1" stop-color="#a9c8ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="lapKeys" width="27" height="15" patternUnits="userSpaceOnUse">
+      <rect x="1.2" y="1.2" width="24.6" height="12" rx="3.4" fill="#1a1d29"/><rect x="1.2" y="9.6" width="24.6" height="3.6" rx="2.4" fill="#0d0f17" opacity=".7"/>
+    </pattern>
+    <filter id="lapBlur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="38"/></filter>
+    <filter id="lapBlurS" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <ellipse cx="400" cy="420" rx="340" ry="250" fill="url(#lapGlow)"/>
+  <ellipse cx="400" cy="642" rx="290" ry="30" fill="#0d1226" opacity=".5" filter="url(#lapBlurS)"/>
+  <!-- lid -->
+  <rect x="178" y="126" width="444" height="318" rx="24" fill="url(#lapLid)"/>
+  <rect x="179" y="127" width="442" height="316" rx="23" fill="none" stroke="#ffffff" stroke-opacity=".16" stroke-width="1.5"/>
+  <rect x="194" y="142" width="412" height="276" rx="12" fill="url(#lapScreen)"/>
+  <!-- ui on screen -->
+  <rect x="194" y="142" width="86" height="276" rx="12" fill="#ffffff" opacity=".28"/>
+  <circle cx="214" cy="166" r="6" fill="#3b3560" opacity=".8"/>
+  <rect x="228" y="162" width="34" height="6" rx="3" fill="#3b3560" opacity=".55"/>
+  <rect x="208" y="196" width="58" height="7" rx="3.5" fill="#3b3560" opacity=".35"/>
+  <rect x="208" y="212" width="44" height="7" rx="3.5" fill="#3b3560" opacity=".25"/>
+  <rect x="208" y="228" width="52" height="7" rx="3.5" fill="#3b3560" opacity=".25"/>
+  <rect x="300" y="164" width="164" height="9" rx="4.5" fill="#2a2c4d" opacity=".75"/>
+  <rect x="300" y="184" width="94" height="7" rx="3.5" fill="#2a2c4d" opacity=".4"/>
+  <rect x="300" y="212" width="132" height="86" rx="12" fill="url(#lapCard)"/>
+  <path d="M314 276c10-22 18-34 28-22s16 18 26-6 16-30 26-10 14 16 24-2" fill="none" stroke="#6f5fd0" stroke-width="3.2" stroke-linecap="round"/>
+  <rect x="446" y="212" width="142" height="86" rx="12" fill="url(#lapCard)"/>
+  <circle cx="517" cy="255" r="24" fill="none" stroke="#ffffff" stroke-width="7" opacity=".8"/>
+  <circle cx="517" cy="255" r="24" fill="none" stroke="url(#lapBar)" stroke-width="7" stroke-dasharray="106 45" stroke-linecap="round" transform="rotate(-90 517 255)"/>
+  <rect x="300" y="312" width="288" height="86" rx="12" fill="url(#lapCard)" opacity=".8"/>
+  <rect x="316" y="330" width="120" height="8" rx="4" fill="#2a2c4d" opacity=".5"/>
+  <rect x="316" y="348" width="256" height="6" rx="3" fill="#2a2c4d" opacity=".2"/>
+  <rect x="316" y="362" width="220" height="6" rx="3" fill="#2a2c4d" opacity=".2"/>
+  <rect x="316" y="376" width="180" height="6" rx="3" fill="#2a2c4d" opacity=".2"/>
+  <circle cx="496" cy="186" r="4" fill="#8ea4e0"/>
+  <!-- base -->
+  <path d="M176 444h448l58 178a16 16 0 0 1-15 20H133a16 16 0 0 1-15-20z" fill="url(#lapDeck)"/>
+  <path d="M176 444h448l8 24H168z" fill="#0c0d14" opacity=".55"/>
+  <path d="M136 622h528" stroke="#ffffff" stroke-opacity=".2" stroke-width="2"/>
+  <rect x="206" y="474" width="388" height="104" rx="10" fill="url(#lapKeys)"/>
+  <rect x="316" y="592" width="168" height="20" rx="7" fill="#1b1f2d" stroke="#ffffff" stroke-opacity=".14"/>
+  <g fill="#cfe0ff" opacity=".8">
+    <path d="M636 132l5 14 14 5-14 5-5 14-5-14-14-5 14-5z"/>
+    <circle cx="150" cy="170" r="5"/><circle cx="676" cy="374" r="4" opacity=".6"/>
+  </g>
+</svg>

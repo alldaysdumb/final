@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Aether Mic S1 studio condenser microphone in rose">
+  <defs>
+    <linearGradient id="mcMetal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2a2029"/><stop offset=".2" stop-color="#6b5564"/>
+      <stop offset=".45" stop-color="#f0c3d6"/><stop offset=".62" stop-color="#8a6b7f"/>
+      <stop offset=".85" stop-color="#2c222c"/><stop offset="1" stop-color="#151018"/>
+    </linearGradient>
+    <linearGradient id="mcBody" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#171218"/><stop offset=".25" stop-color="#463845"/>
+      <stop offset=".5" stop-color="#8d6f83"/><stop offset=".75" stop-color="#3a2e3a"/><stop offset="1" stop-color="#120e14"/>
+    </linearGradient>
+    <radialGradient id="mcGrille" cx="42%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#ffe6f0"/><stop offset=".4" stop-color="#f0b3ce"/><stop offset=".8" stop-color="#a56d8c"/><stop offset="1" stop-color="#4e3147"/>
+    </radialGradient>
+    <pattern id="mcDots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="none"/>
+      <circle cx="3.5" cy="3.5" r="2.1" fill="#3b2238" opacity=".5"/><circle cx="10.5" cy="10.5" r="2.1" fill="#3b2238" opacity=".5"/>
+    </pattern>
+    <radialGradient id="mcGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f4b6ce" stop-opacity=".6"/><stop offset="1" stop-color="#f4b6ce" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mcBase" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#4a3a47"/><stop offset=".6" stop-color="#1d161e"/><stop offset="1" stop-color="#0c0a0e"/>
+    </radialGradient>
+    <filter id="mcBlur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="34"/></filter>
+    <filter id="mcBlurS" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <ellipse cx="400" cy="400" rx="310" ry="300" fill="url(#mcGlow)"/>
+  <ellipse cx="400" cy="676" rx="210" ry="28" fill="#1d0f1a" opacity=".5" filter="url(#mcBlurS)"/>
+  <!-- shock mount ring -->
+  <circle cx="400" cy="372" r="164" fill="none" stroke="#2a2029" stroke-width="16"/>
+  <circle cx="400" cy="372" r="164" fill="none" stroke="#f0c3d6" stroke-opacity=".45" stroke-width="3"/>
+  <g stroke="#3a2c38" stroke-width="8" stroke-linecap="round">
+    <path d="M400 214v34"/><path d="M400 496v34"/><path d="M242 372h34"/><path d="M524 372h34"/>
+    <path d="M288 260l24 24"/><path d="M512 260l-24 24"/><path d="M288 484l24-24"/><path d="M512 484l-24-24"/>
+  </g>
+  <g stroke="#e9b4cc" stroke-width="3" opacity=".7">
+    <path d="M400 218v30"/><path d="M400 496v30"/><path d="M246 372h30"/><path d="M524 372h30"/>
+  </g>
+  <!-- capsule -->
+  <rect x="316" y="132" width="168" height="300" rx="70" fill="url(#mcMetal)"/>
+  <rect x="326" y="142" width="148" height="280" rx="64" fill="url(#mcGrille)"/>
+  <rect x="326" y="142" width="148" height="280" rx="64" fill="url(#mcDots)"/>
+  <g stroke="#3b2238" stroke-opacity=".28" stroke-width="2.4">
+    <path d="M326 196h148"/><path d="M326 262h148"/><path d="M326 328h148"/><path d="M326 388h148"/>
+  </g>
+  <rect x="356" y="152" width="22" height="222" rx="11" fill="#ffffff" opacity=".22"/>
+  <path d="M352 142h96" stroke="#ffffff" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+  <!-- body -->
+  <path d="M330 424h140l-14 132h-112z" fill="url(#mcBody)"/>
+  <rect x="344" y="548" width="112" height="30" rx="10" fill="#231a24"/>
+  <rect x="344" y="548" width="112" height="6" rx="3" fill="#f0c3d6" opacity=".55"/>
+  <!-- grille wires -->
+  <g fill="#f0c3d6" opacity=".8">
+    <circle cx="560" cy="214" r="4"/><circle cx="232" cy="180" r="3"/><circle cx="610" cy="330" r="3" opacity=".6"/>
+  </g>
+  <!-- stand -->
+  <rect x="382" y="576" width="36" height="72" rx="8" fill="url(#mcMetal)"/>
+  <ellipse cx="400" cy="664" rx="128" ry="34" fill="url(#mcBase)"/>
+  <ellipse cx="400" cy="656" rx="128" ry="34" fill="#2e2430"/>
+  <ellipse cx="400" cy="654" rx="128" ry="34" fill="none" stroke="#f0c3d6" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M640 250l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="#ffd3e6" opacity=".85"/>
+  <path d="M176 420l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="#ffd3e6" opacity=".6"/>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Aether Core X desktop computer with glass panel and periwinkle lighting">
+  <defs>
+    <linearGradient id="pcCase" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#545a78"/><stop offset=".22" stop-color="#23263a"/>
+      <stop offset=".55" stop-color="#11121c"/><stop offset=".8" stop-color="#2b2f47"/><stop offset="1" stop-color="#0b0c12"/>
+    </linearGradient>
+    <linearGradient id="pcFront" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#191b29"/><stop offset=".5" stop-color="#2c3049"/><stop offset="1" stop-color="#141622"/>
+    </linearGradient>
+    <linearGradient id="pcGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c7d2ff" stop-opacity=".26"/><stop offset=".4" stop-color="#9aa8f5" stop-opacity=".1"/><stop offset="1" stop-color="#f3bfd9" stop-opacity=".16"/>
+    </linearGradient>
+    <radialGradient id="pcFan" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#bcc8ff"/><stop offset=".75" stop-color="#7f8bea"/><stop offset="1" stop-color="#4f56b8"/>
+    </radialGradient>
+    <radialGradient id="pcGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#9fa9ff" stop-opacity=".6"/><stop offset="1" stop-color="#9fa9ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pcRgb" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b9ceff"/><stop offset=".5" stop-color="#c9b8ff"/><stop offset="1" stop-color="#f3bfd9"/>
+    </linearGradient>
+    <filter id="pcBlur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="34"/></filter>
+    <filter id="pcBlurS" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <ellipse cx="400" cy="430" rx="320" ry="300" fill="url(#pcGlow)"/>
+  <ellipse cx="400" cy="690" rx="230" ry="28" fill="#0c0f24" opacity=".55" filter="url(#pcBlurS)"/>
+  <!-- tower shadow side -->
+  <path d="M236 120h48v560h-48z" fill="#0e101a"/>
+  <!-- main case -->
+  <rect x="250" y="120" width="300" height="560" rx="26" fill="url(#pcCase)"/>
+  <rect x="251" y="121" width="298" height="558" rx="25" fill="none" stroke="#ffffff" stroke-opacity=".16" stroke-width="1.6"/>
+  <!-- front panel -->
+  <rect x="520" y="132" width="46" height="536" rx="18" fill="url(#pcFront)"/>
+  <g stroke="#b9ceff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round">
+    <path d="M532 176h22"/><path d="M532 190h22"/><path d="M532 204h22"/><path d="M532 218h22"/><path d="M532 232h22"/><path d="M532 246h22"/>
+  </g>
+  <circle cx="543" cy="628" r="8" fill="#c9b8ff"/>
+  <rect x="536" y="600" width="14" height="4" rx="2" fill="#8f9bff"/>
+  <!-- glass side -->
+  <rect x="274" y="144" width="228" height="512" rx="16" fill="#0c0e1a"/>
+  <rect x="274" y="144" width="228" height="512" rx="16" fill="url(#pcGlass)"/>
+  <!-- internals: motherboard glow -->
+  <rect x="286" y="156" width="204" height="488" rx="12" fill="#12152a"/>
+  <rect x="286" y="156" width="204" height="488" rx="12" fill="url(#pcRgb)" opacity=".1"/>
+  <!-- RGB strips -->
+  <rect x="292" y="164" width="6" height="472" rx="3" fill="url(#pcRgb)" opacity=".9"/>
+  <rect x="296" y="164" width="6" height="472" rx="3" fill="url(#pcRgb)" opacity=".4" filter="url(#pcBlur)"/>
+  <!-- GPU -->
+  <rect x="312" y="396" width="164" height="58" rx="10" fill="#1c2038"/>
+  <rect x="312" y="396" width="164" height="58" rx="10" fill="none" stroke="#b9ceff" stroke-opacity=".4"/>
+  <rect x="322" y="408" width="144" height="4" rx="2" fill="url(#pcRgb)"/>
+  <rect x="322" y="438" width="60" height="5" rx="2.5" fill="#8e9cf0" opacity=".7"/>
+  <text x="520" y="600" font-family="monospace" font-size="0" fill="none">AETHER CORE X</text>
+  <!-- fans -->
+  <g>
+    <circle cx="366" cy="228" r="52" fill="#151a36" stroke="#aebcff" stroke-opacity=".55" stroke-width="4"/>
+    <circle cx="366" cy="228" r="38" fill="url(#pcFan)"/>
+    <g fill="#151a36" opacity=".85">
+      <path d="M366 228c14-10 30-24 22-38-16 2-26 18-22 38z"/><path d="M366 228c14 10 30 24 22 38-16-2-26-18-22-38z"/>
+      <path d="M366 228c-14 10-30 24-22 38 16-2 26-18 22-38z"/><path d="M366 228c-14-10-30-24-22-38 16 2 26 18 22 38z"/>
+    </g>
+    <circle cx="366" cy="228" r="11" fill="#e6ecff"/>
+  </g>
+  <g>
+    <circle cx="366" cy="320" r="40" fill="#151a36" stroke="#aebcff" stroke-opacity=".45" stroke-width="4"/>
+    <circle cx="366" cy="320" r="28" fill="url(#pcFan)"/>
+    <g fill="#151a36" opacity=".85">
+      <path d="M366 320c10-8 22-18 16-28-12 2-19 14-16 28z"/><path d="M366 320c10 8 22 18 16 28-12-2-19-14-16-28z"/>
+      <path d="M366 320c-10 8-22 18-16 28 12-2 19-14 16-28z"/><path d="M366 320c-10-8-22-18-16-28 12 2 19 14 16 28z"/>
+    </g>
+    <circle cx="366" cy="320" r="8" fill="#e6ecff"/>
+  </g>
+  <!-- AIO cooler + ram -->
+  <rect x="436" y="176" width="44" height="98" rx="10" fill="#1a1e38" stroke="#b9ceff" stroke-opacity=".35"/>
+  <circle cx="458" cy="208" r="15" fill="url(#pcRgb)" opacity=".9"/>
+  <rect x="436" y="292" width="44" height="86" rx="8" fill="#1a1e38" stroke="#c9b8ff" stroke-opacity=".3"/>
+  <rect x="444" y="300" width="28" height="6" rx="3" fill="url(#pcRgb)" opacity=".8"/>
+  <!-- glass reflection -->
+  <path d="M300 150l120 0-150 360v-330a30 30 0 0 1 30-30z" fill="#ffffff" opacity=".07"/>
+  <!-- top handle / detail -->
+  <rect x="300" y="106" width="140" height="16" rx="8" fill="#1a1d30"/>
+  <!-- feet -->
+  <rect x="282" y="676" width="60" height="16" rx="8" fill="#0a0b12"/>
+  <rect x="470" y="676" width="60" height="16" rx="8" fill="#0a0b12"/>
+  <g fill="#d9d2ff" opacity=".85">
+    <path d="M620 190l5 14 14 5-14 5-5 14-5-14-14-5 14-5z"/>
+    <path d="M166 280l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" opacity=".7"/>
+    <circle cx="650" cy="420" r="5"/><circle cx="148" cy="480" r="4" opacity=".6"/>
+  </g>
+</svg>

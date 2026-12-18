@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Aether Glide M2 wireless mouse in pale pink">
+  <defs>
+    <linearGradient id="msBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b4f66"/><stop offset=".22" stop-color="#2b2533"/>
+      <stop offset=".55" stop-color="#16131c"/><stop offset=".8" stop-color="#322a3d"/><stop offset="1" stop-color="#100e15"/>
+    </linearGradient>
+    <linearGradient id="msTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".28"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".04"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="msPink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe1ef"/><stop offset=".5" stop-color="#f5b3d2"/><stop offset="1" stop-color="#d98bb4"/>
+    </linearGradient>
+    <linearGradient id="msWheel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f9d3e6"/><stop offset="1" stop-color="#b76f97"/>
+    </linearGradient>
+    <radialGradient id="msGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f7b6d5" stop-opacity=".6"/><stop offset="1" stop-color="#f7b6d5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="msUnder" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff9fd0" stop-opacity=".75"/><stop offset="1" stop-color="#ff9fd0" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="msBlur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="34"/></filter>
+    <filter id="msBlurS" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <ellipse cx="400" cy="420" rx="310" ry="270" fill="url(#msGlow)"/>
+  <ellipse cx="400" cy="612" rx="190" ry="46" fill="url(#msUnder)" opacity=".8" filter="url(#msBlurS)"/>
+  <ellipse cx="400" cy="640" rx="150" ry="26" fill="#1a0f1c" opacity=".45" filter="url(#msBlurS)"/>
+  <g transform="rotate(-24 400 400)">
+    <!-- base glow ring -->
+    <path d="M400 156c86 0 132 78 132 196 0 136-58 236-132 236s-132-100-132-236c0-118 46-196 132-196z" fill="url(#msBody)"/>
+    <!-- top shell -->
+    <path d="M400 166c74 0 114 70 114 178 0 70-14 132-38 176-16 28-42 34-76 34s-60-6-76-34c-24-44-38-106-38-176 0-108 40-178 114-178z" fill="url(#msBody)"/>
+    <path d="M400 168c72 0 110 68 110 174 0 34-3 66-9 96-22-10-38-56-46-122-6-52-26-96-55-118-29 22-49 66-55 118-8 66-24 112-46 122-6-30-9-62-9-96 0-106 38-174 110-174z" fill="url(#msTop)"/>
+    <!-- pink side strip -->
+    <path d="M274 430c18 90 62 156 126 156s108-66 126-156c8 34 8 60 0 88-20 70-68 112-126 112s-106-42-126-112c-8-28-8-54 0-88z" fill="url(#msPink)" opacity=".92"/>
+    <!-- split lines -->
+    <path d="M400 172v148" stroke="#0c0a10" stroke-width="3" opacity=".65"/>
+    <path d="M282 300c24 14 70 22 118 22s94-8 118-22" fill="none" stroke="#ffffff" stroke-opacity=".12" stroke-width="2"/>
+    <path d="M292 446c26 12 64 18 108 18s82-6 108-18" fill="none" stroke="#0b0910" stroke-opacity=".55" stroke-width="3"/>
+    <!-- wheel -->
+    <rect x="384" y="208" width="32" height="92" rx="16" fill="#0d0b12"/>
+    <rect x="389" y="214" width="22" height="80" rx="11" fill="url(#msWheel)"/>
+    <g stroke="#7d4567" stroke-opacity=".55" stroke-width="1.6">
+      <path d="M391 232h18"/><path d="M391 244h18"/><path d="M391 256h18"/><path d="M391 268h18"/><path d="M391 280h18"/>
+    </g>
+    <!-- side buttons -->
+    <rect x="268" y="318" width="10" height="38" rx="5" fill="#f5b3d2" opacity=".85"/>
+    <rect x="268" y="364" width="10" height="30" rx="5" fill="#f5b3d2" opacity=".55"/>
+    <!-- soft highlight -->
+    <ellipse cx="352" cy="248" rx="34" ry="56" fill="#ffffff" opacity=".12" transform="rotate(-18 352 248)"/>
+    <circle cx="400" cy="548" r="6" fill="#ffe1ef" opacity=".9"/>
+  </g>
+  <!-- cable-free signal arcs -->
+  <g fill="none" stroke="#f5b3d2" stroke-width="4" stroke-linecap="round" opacity=".8">
+    <path d="M604 190a84 84 0 0 1 72 72"/>
+    <path d="M620 156a120 116 0 0 1 104 102" opacity=".55"/>
+  </g>
+  <g fill="#ffd3e6" opacity=".85">
+    <path d="M168 250l4.4 12.4 12.4 4.4-12.4 4.4-4.4 12.4-4.4-12.4-12.4-4.4 12.4-4.4z"/>
+    <circle cx="650" cy="410" r="5"/><circle cx="140" cy="430" r="4" opacity=".6"/>
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Aether View 27 display with a pale blue screen">
+  <defs>
+    <linearGradient id="mnFrame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#565d78"/><stop offset=".22" stop-color="#252939"/>
+      <stop offset=".55" stop-color="#11131c"/><stop offset=".82" stop-color="#2b3046"/><stop offset="1" stop-color="#0c0d13"/>
+    </linearGradient>
+    <linearGradient id="mnScreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef5ff"/><stop offset=".4" stop-color="#c4d9ff"/><stop offset=".75" stop-color="#a6bdf5"/><stop offset="1" stop-color="#c9b8f5"/>
+    </linearGradient>
+    <linearGradient id="mnHill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7f8ee6"/><stop offset=".5" stop-color="#b0a3f2"/><stop offset="1" stop-color="#f3bfd9"/>
+    </linearGradient>
+    <linearGradient id="mnStand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1c1f2d"/><stop offset=".3" stop-color="#5a627c"/><stop offset=".55" stop-color="#2a2f43"/><stop offset=".8" stop-color="#6a7390"/><stop offset="1" stop-color="#12141d"/>
+    </linearGradient>
+    <radialGradient id="mnGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#b6d0ff" stop-opacity=".55"/><stop offset="1" stop-color="#b6d0ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="mnBlur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="36"/></filter>
+    <filter id="mnBlurS" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <ellipse cx="400" cy="380" rx="350" ry="250" fill="url(#mnGlow)"/>
+  <ellipse cx="400" cy="652" rx="230" ry="26" fill="#0d1328" opacity=".5" filter="url(#mnBlurS)"/>
+  <!-- stand base -->
+  <ellipse cx="400" cy="638" rx="168" ry="30" fill="url(#mnStand)"/>
+  <ellipse cx="400" cy="632" rx="168" ry="30" fill="#262b40"/>
+  <ellipse cx="400" cy="630" rx="168" ry="30" fill="none" stroke="#b9ceff" stroke-opacity=".3" stroke-width="2"/>
+  <!-- neck -->
+  <path d="M356 470h88l-14 160h-60z" fill="url(#mnStand)"/>
+  <!-- screen body -->
+  <rect x="96" y="128" width="608" height="356" rx="26" fill="url(#mnFrame)"/>
+  <rect x="97" y="129" width="606" height="354" rx="25" fill="none" stroke="#ffffff" stroke-opacity=".18" stroke-width="1.6"/>
+  <rect x="112" y="144" width="576" height="312" rx="12" fill="url(#mnScreen)"/>
+  <!-- desktop ui -->
+  <rect x="112" y="144" width="576" height="26" rx="12" fill="#ffffff" opacity=".3"/>
+  <circle cx="130" cy="157" r="4" fill="#5a5f95" opacity=".7"/><circle cx="144" cy="157" r="4" fill="#5a5f95" opacity=".45"/><circle cx="158" cy="157" r="4" fill="#5a5f95" opacity=".3"/>
+  <rect x="496" y="152" width="70" height="10" rx="5" fill="#ffffff" opacity=".55"/>
+  <rect x="574" y="152" width="98" height="10" rx="5" fill="#ffffff" opacity=".35"/>
+  <!-- widgets -->
+  <rect x="136" y="190" width="150" height="110" rx="14" fill="#ffffff" opacity=".62"/>
+  <rect x="152" y="206" width="64" height="8" rx="4" fill="#3a3f6e" opacity=".65"/>
+  <rect x="152" y="222" width="96" height="6" rx="3" fill="#3a3f6e" opacity=".3"/>
+  <path d="M152 282c18-26 28-44 42-26s22 12 36-10 24-20 42 2" fill="none" stroke="#6f63d8" stroke-width="4" stroke-linecap="round"/>
+  <rect x="302" y="190" width="172" height="110" rx="14" fill="#ffffff" opacity=".42"/>
+  <circle cx="388" cy="244" r="30" fill="none" stroke="#ffffff" stroke-width="9" opacity=".8"/>
+  <circle cx="388" cy="244" r="30" fill="none" stroke="url(#mnHill)" stroke-width="9" stroke-dasharray="128 60" stroke-linecap="round" transform="rotate(-90 388 244)"/>
+  <rect x="490" y="190" width="182" height="110" rx="14" fill="#ffffff" opacity=".55"/>
+  <rect x="506" y="208" width="84" height="8" rx="4" fill="#3a3f6e" opacity=".6"/>
+  <g fill="#8d80e0" opacity=".8">
+    <rect x="506" y="252" width="16" height="30" rx="5"/><rect x="530" y="236" width="16" height="46" rx="5" fill="#f0a9cf"/><rect x="554" y="260" width="16" height="22" rx="5"/><rect x="578" y="228" width="16" height="54" rx="5" fill="#9fb8f5"/><rect x="602" y="244" width="16" height="38" rx="5"/>
+  </g>
+  <!-- wallpaper hills bottom -->
+  <path d="M112 404c74-58 140-88 214-42 70 44 122 10 186-34 62-42 118-34 176 4v24H112z" fill="url(#mnHill)" opacity=".55"/>
+  <path d="M112 424c90-38 160-54 250-18 80 32 156 18 226-14 34-16 72-18 100-10v48H112z" fill="#5c5fc0" opacity=".35"/>
+  <!-- chin + details -->
+  <rect x="368" y="462" width="64" height="6" rx="3" fill="#b9ceff" opacity=".6"/>
+  <circle cx="400" cy="455" r="3" fill="#f3bfd9" opacity=".9"/>
+  <!-- floating accents -->
+  <g fill="#cfe0ff" opacity=".85">
+    <path d="M668 130l5 14 14 5-14 5-5 14-5-14-14-5 14-5z"/>
+    <path d="M134 110l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" opacity=".7"/>
+    <circle cx="684" cy="470" r="5" fill="#f3bfd9"/><circle cx="112" cy="520" r="4" opacity=".6"/>
+  </g>
+</svg>
